@@ -1,0 +1,1019 @@
+<!DOCTYPE html>
+<html lang="sv" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Min Elektriker i Norrköping | Elinstallation & Service</title>
+  <meta name="description" content="Min Elektriker i Norrköping hjälper dig med elinstallationer, elservice, renoveringar och nyproduktion i Norrköping med omnejd.">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Inter", sans-serif;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: "Manrope", sans-serif;
+    }
+
+    .hero-bg {
+      background:
+        linear-gradient(90deg, rgba(7, 12, 22, 0.96) 0%, rgba(7, 12, 22, 0.82) 48%, rgba(7, 12, 22, 0.42) 100%),
+        url("https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=1800&q=85");
+      background-size: cover;
+      background-position: center;
+    }
+
+    .service-image-1 {
+      background-image:
+        linear-gradient(rgba(0,0,0,.18), rgba(0,0,0,.18)),
+        url("https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=900&q=85");
+    }
+
+    .service-image-2 {
+      background-image:
+        linear-gradient(rgba(0,0,0,.18), rgba(0,0,0,.18)),
+        url("https://images.unsplash.com/photo-1555963966-b7ae540c5f9e?auto=format&fit=crop&w=900&q=85");
+    }
+
+    .service-image-3 {
+      background-image:
+        linear-gradient(rgba(0,0,0,.18), rgba(0,0,0,.18)),
+        url("https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=900&q=85");
+    }
+
+    .service-image-4 {
+      background-image:
+        linear-gradient(rgba(0,0,0,.18), rgba(0,0,0,.18)),
+        url("https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=900&q=85");
+    }
+
+    .service-image {
+      background-size: cover;
+      background-position: center;
+    }
+
+    .card-hover {
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+
+    .card-hover:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 45px rgba(0,0,0,.10);
+    }
+
+    .fade {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+
+    .fade.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+
+<body class="bg-white text-slate-900">
+
+<!-- ================= HEADER ================= -->
+
+<header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+
+    <div class="h-20 flex items-center justify-between">
+
+      <a href="#home" class="flex items-center gap-3">
+
+        <div class="w-10 h-10 rounded-lg bg-yellow-400 flex items-center justify-center">
+          <svg class="w-6 h-6 text-slate-950" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+          </svg>
+        </div>
+
+        <div>
+          <div class="font-extrabold text-lg leading-none">
+            Min Elektriker
+          </div>
+          <div class="text-xs text-slate-500 mt-1">
+            Norrköping med omnejd
+          </div>
+        </div>
+
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-semibold">
+
+        <a href="#home" class="hover:text-yellow-500 transition">
+          Hem
+        </a>
+
+        <a href="#services" class="hover:text-yellow-500 transition">
+          Tjänster
+        </a>
+
+        <a href="#about" class="hover:text-yellow-500 transition">
+          Om oss
+        </a>
+
+        <a href="#process" class="hover:text-yellow-500 transition">
+          Så fungerar det
+        </a>
+
+        <a href="#contact"
+           class="bg-slate-950 text-white px-5 py-3 rounded-lg hover:bg-slate-800 transition">
+          Kontakta oss
+        </a>
+
+      </nav>
+
+      <button
+        id="menuButton"
+        class="md:hidden p-2"
+        aria-label="Öppna meny">
+
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+
+      </button>
+
+    </div>
+
+  </div>
+
+  <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-slate-200">
+
+    <div class="px-5 py-5 flex flex-col gap-4 font-semibold">
+
+      <a href="#home">Hem</a>
+      <a href="#services">Tjänster</a>
+      <a href="#about">Om oss</a>
+      <a href="#process">Så fungerar det</a>
+
+      <a href="#contact"
+         class="bg-yellow-400 text-slate-950 text-center px-5 py-3 rounded-lg">
+        Kontakta oss
+      </a>
+
+    </div>
+
+  </div>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<main id="home">
+
+<section class="hero-bg min-h-[720px] pt-20 flex items-center">
+
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 w-full">
+
+    <div class="max-w-3xl text-white py-24 lg:py-32">
+
+      <div class="inline-flex items-center gap-2 bg-yellow-400 text-slate-950 px-4 py-2 rounded-full text-sm font-bold mb-7">
+
+        <span class="w-2 h-2 rounded-full bg-slate-950"></span>
+
+        Elektriker i Norrköping
+
+      </div>
+
+      <h1 class="text-4xl sm:text-5xl lg:text-7xl font-extrabold leading-tight tracking-tight">
+
+        Elinstallationer
+        <span class="text-yellow-400">som fungerar.</span>
+
+      </h1>
+
+      <p class="mt-7 text-lg lg:text-xl text-slate-200 max-w-2xl leading-relaxed">
+
+        Behöver du hjälp med elinstallationer, service eller el i samband med renovering?
+        Min Elektriker hjälper dig från första kontakt till färdigt arbete.
+
+      </p>
+
+      <div class="mt-9 flex flex-col sm:flex-row gap-4">
+
+        <a href="#contact"
+           class="inline-flex justify-center items-center bg-yellow-400 text-slate-950 font-bold px-7 py-4 rounded-lg hover:bg-yellow-300 transition">
+
+          Begär offert
+
+          <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M5 12h14M13 6l6 6-6 6"/>
+          </svg>
+
+        </a>
+
+        <a href="tel:+46735119927"
+           class="inline-flex justify-center items-center border border-white/40 text-white font-bold px-7 py-4 rounded-lg hover:bg-white hover:text-slate-950 transition">
+
+          Ring oss
+
+          <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.12.9.33 1.78.62 2.63a2 2 0 01-.45 2.11L8 9.73a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0122 16.92z"/>
+          </svg>
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================= TRUST BAR ================= -->
+
+<section class="bg-yellow-400">
+
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+
+    <div class="grid sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-slate-950/10">
+
+      <div class="py-6 flex items-center justify-center gap-3 font-bold">
+
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 17l-6.5 4L7.5 13.5 2 9h7l3-7z"/>
+        </svg>
+
+        Professionellt arbete
+
+      </div>
+
+      <div class="py-6 flex items-center justify-center gap-3 font-bold">
+
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path d="M5 13l4 4L19 7"/>
+        </svg>
+
+        Tydlig kommunikation
+
+      </div>
+
+      <div class="py-6 flex items-center justify-center gap-3 font-bold">
+
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+        </svg>
+
+        Fokus på kvalitet
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================= SERVICES ================= -->
+
+<section id="services" class="py-24 lg:py-32 bg-slate-50">
+
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+
+    <div class="max-w-2xl mb-14 fade">
+
+      <p class="text-yellow-600 font-bold uppercase tracking-wider text-sm">
+        Våra tjänster
+      </p>
+
+      <h2 class="text-4xl lg:text-5xl font-extrabold mt-3">
+        Elhjälp för både små och stora projekt.
+      </h2>
+
+      <p class="mt-5 text-slate-600 text-lg leading-relaxed">
+        Oavsett om det handlar om en mindre installation eller ett större projekt
+        kan vi hjälpa dig att hitta en lösning som passar.
+      </p>
+
+    </div>
+
+
+    <div class="grid md:grid-cols-2 gap-7">
+
+
+      <!-- Service 1 -->
+
+      <article class="bg-white rounded-2xl overflow-hidden shadow-sm card-hover fade">
+
+        <div class="service-image service-image-1 h-64"></div>
+
+        <div class="p-7">
+
+          <div class="w-11 h-11 bg-yellow-100 rounded-lg flex items-center justify-center mb-5">
+
+            <svg class="w-6 h-6 text-yellow-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+            </svg>
+
+          </div>
+
+          <h3 class="text-2xl font-bold">
+            Elinstallationer
+          </h3>
+
+          <p class="mt-3 text-slate-600 leading-relaxed">
+            Elinstallationer för bostäder och olika typer av projekt.
+            Vi hjälper dig med elektriska lösningar utifrån projektets behov.
+          </p>
+
+        </div>
+
+      </article>
+
+
+      <!-- Service 2 -->
+
+      <article class="bg-white rounded-2xl overflow-hidden shadow-sm card-hover fade">
+
+        <div class="service-image service-image-2 h-64"></div>
+
+        <div class="p-7">
+
+          <div class="w-11 h-11 bg-yellow-100 rounded-lg flex items-center justify-center mb-5">
+
+            <svg class="w-6 h-6 text-yellow-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94z"/>
+            </svg>
+
+          </div>
+
+          <h3 class="text-2xl font-bold">
+            Elservice
+          </h3>
+
+          <p class="mt-3 text-slate-600 leading-relaxed">
+            Behöver du hjälp med felsökning, service eller andra elrelaterade arbeten?
+            Hör av dig så går vi igenom vad du behöver hjälp med.
+          </p>
+
+        </div>
+
+      </article>
+
+
+      <!-- Service 3 -->
+
+      <article class="bg-white rounded-2xl overflow-hidden shadow-sm card-hover fade">
+
+        <div class="service-image service-image-3 h-64"></div>
+
+        <div class="p-7">
+
+          <div class="w-11 h-11 bg-yellow-100 rounded-lg flex items-center justify-center mb-5">
+
+            <svg class="w-6 h-6 text-yellow-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0h6"/>
+            </svg>
+
+          </div>
+
+          <h3 class="text-2xl font-bold">
+            Renovering
+          </h3>
+
+          <p class="mt-3 text-slate-600 leading-relaxed">
+            Elinstallationer i samband med renovering och ombyggnation.
+            Vi anpassar arbetet efter projektets förutsättningar.
+          </p>
+
+        </div>
+
+      </article>
+
+
+      <!-- Service 4 -->
+
+      <article class="bg-white rounded-2xl overflow-hidden shadow-sm card-hover fade">
+
+        <div class="service-image service-image-4 h-64"></div>
+
+        <div class="p-7">
+
+          <div class="w-11 h-11 bg-yellow-100 rounded-lg flex items-center justify-center mb-5">
+
+            <svg class="w-6 h-6 text-yellow-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M4 20h16M6 17V7l6-4 6 4v10M9 17v-5h6v5"/>
+            </svg>
+
+          </div>
+
+          <h3 class="text-2xl font-bold">
+            Nyproduktion
+          </h3>
+
+          <p class="mt-3 text-slate-600 leading-relaxed">
+            Elinstallationer och elektriska lösningar i samband med nyproduktion
+            och nya byggprojekt.
+          </p>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about" class="py-24 lg:py-32 bg-white">
+
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+
+    <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+      <div class="fade">
+
+        <p class="text-yellow-600 font-bold uppercase tracking-wider text-sm">
+          Om företaget
+        </p>
+
+        <h2 class="text-4xl lg:text-5xl font-extrabold mt-3">
+          En lokal elektriker med fokus på ett bra resultat.
+        </h2>
+
+        <p class="mt-6 text-lg text-slate-600 leading-relaxed">
+          Min Elektriker i Norrköping arbetar med elinstallationer och
+          elrelaterade projekt i Norrköping och närområdet.
+        </p>
+
+        <p class="mt-4 text-lg text-slate-600 leading-relaxed">
+          Målet är en tydlig och smidig process från första kontakt till
+          färdigt arbete, med fokus på kvalitet och en lösning som passar
+          projektets behov.
+        </p>
+
+        <a href="#contact"
+           class="inline-flex items-center mt-8 font-bold text-slate-950 hover:text-yellow-600 transition">
+
+          Prata med oss
+
+          <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M5 12h14M13 6l6 6-6 6"/>
+          </svg>
+
+        </a>
+
+      </div>
+
+
+      <div class="fade">
+
+        <div class="rounded-2xl overflow-hidden shadow-xl">
+
+          <img
+            src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=1100&q=85"
+            alt="Elektriker som arbetar med elinstallation"
+            class="w-full h-[500px] object-cover">
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================= PROCESS ================= -->
+
+<section id="process" class="py-24 lg:py-32 bg-slate-950 text-white">
+
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+
+    <div class="text-center max-w-2xl mx-auto mb-16 fade">
+
+      <p class="text-yellow-400 font-bold uppercase tracking-wider text-sm">
+        Så fungerar det
+      </p>
+
+      <h2 class="text-4xl lg:text-5xl font-extrabold mt-3">
+        En enkel väg från idé till färdigt arbete.
+      </h2>
+
+    </div>
+
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+
+      <div class="fade">
+
+        <div class="text-yellow-400 text-5xl font-extrabold mb-5">
+          01
+        </div>
+
+        <h3 class="text-xl font-bold mb-3">
+          Kontakta oss
+        </h3>
+
+        <p class="text-slate-400 leading-relaxed">
+          Berätta vad du behöver hjälp med och vad projektet gäller.
+        </p>
+
+      </div>
+
+
+      <div class="fade">
+
+        <div class="text-yellow-400 text-5xl font-extrabold mb-5">
+          02
+        </div>
+
+        <h3 class="text-xl font-bold mb-3">
+          Vi går igenom projektet
+        </h3>
+
+        <p class="text-slate-400 leading-relaxed">
+          Vi går igenom förutsättningarna och vad arbetet innebär.
+        </p>
+
+      </div>
+
+
+      <div class="fade">
+
+        <div class="text-yellow-400 text-5xl font-extrabold mb-5">
+          03
+        </div>
+
+        <h3 class="text-xl font-bold mb-3">
+          Planering
+        </h3>
+
+        <p class="text-slate-400 leading-relaxed">
+          Nästa steg planeras utifrån projektets behov.
+        </p>
+
+      </div>
+
+
+      <div class="fade">
+
+        <div class="text-yellow-400 text-5xl font-extrabold mb-5">
+          04
+        </div>
+
+        <h3 class="text-xl font-bold mb-3">
+          Utförande
+        </h3>
+
+        <p class="text-slate-400 leading-relaxed">
+          Arbetet genomförs med fokus på kvalitet och säkerhet.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================= CTA ================= -->
+
+<section class="py-24 bg-yellow-400">
+
+  <div class="max-w-4xl mx-auto px-5 text-center">
+
+    <h2 class="text-4xl lg:text-5xl font-extrabold text-slate-950">
+      Har du ett elprojekt på gång?
+    </h2>
+
+    <p class="mt-5 text-lg text-slate-800">
+      Hör av dig och berätta vad du behöver hjälp med.
+    </p>
+
+    <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
+
+      <a href="#contact"
+         class="bg-slate-950 text-white px-8 py-4 rounded-lg font-bold hover:bg-slate-800 transition">
+
+        Begär offert
+
+      </a>
+
+      <a href="tel:+46735119927"
+         class="bg-white text-slate-950 px-8 py-4 rounded-lg font-bold hover:bg-slate-100 transition">
+
+        073-511 99 27
+
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact" class="py-24 lg:py-32 bg-slate-50">
+
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+
+    <div class="grid lg:grid-cols-2 gap-16">
+
+      <div class="fade">
+
+        <p class="text-yellow-600 font-bold uppercase tracking-wider text-sm">
+          Kontakt
+        </p>
+
+        <h2 class="text-4xl lg:text-5xl font-extrabold mt-3">
+          Berätta vad du behöver hjälp med.
+        </h2>
+
+        <p class="mt-6 text-lg text-slate-600 leading-relaxed">
+          Kontakta Min Elektriker i Norrköping för att diskutera ditt
+          projekt eller få mer information om våra tjänster.
+        </p>
+
+
+        <div class="mt-10 space-y-6">
+
+
+          <a href="tel:+46735119927"
+             class="flex items-center gap-4 group">
+
+            <div class="w-12 h-12 rounded-xl bg-yellow-400 flex items-center justify-center">
+
+              <svg class="w-6 h-6 text-slate-950" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.12.9.33 1.78.62 2.63a2 2 0 01-.45 2.11L8 9.73a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0122 16.92z"/>
+              </svg>
+
+            </div>
+
+            <div>
+
+              <div class="text-sm text-slate-500">
+                Telefon
+              </div>
+
+              <div class="font-bold text-lg group-hover:text-yellow-600 transition">
+                000-000 00 00
+              </div>
+
+            </div>
+
+          </a>
+
+
+          <div class="flex items-center gap-4">
+
+            <div class="w-12 h-12 rounded-xl bg-slate-950 flex items-center justify-center">
+
+              <svg class="w-6 h-6 text-yellow-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1116 0z"/>
+                <circle cx="12" cy="10" r="2.5"/>
+              </svg>
+
+            </div>
+
+            <div>
+
+              <div class="text-sm text-slate-500">
+                Område
+              </div>
+
+              <div class="font-bold text-lg">
+                Norrköping & Östra Ryd med omnejd
+              </div>
+
+            </div>
+
+          </div>
+
+
+        </div>
+
+      </div>
+
+
+      <!-- CONTACT FORM -->
+
+      <div class="bg-white rounded-2xl shadow-xl p-7 lg:p-9 fade">
+
+        <h3 class="text-2xl font-bold">
+          Begär offert
+        </h3>
+
+        <p class="text-slate-500 mt-2 mb-7">
+          Fyll i formuläret så kan ni återkomma till dig.
+        </p>
+
+
+        <form id="contactForm" class="space-y-5">
+
+
+          <div>
+
+            <label for="name" class="block text-sm font-semibold mb-2">
+              Namn
+            </label>
+
+            <input
+              id="name"
+              name="name"
+              type="text"
+              required
+              placeholder="Ditt namn"
+              class="w-full border border-slate-300 rounded-lg px-4 py-3 outline-none focus:border-yellow-400 focus:ring-2 focus:ring-yellow-100">
+
+          </div>
+
+
+          <div>
+
+            <label for="email" class="block text-sm font-semibold mb-2">
+              E-post
+            </label>
+
+            <input
+              id="email"
+              name="email"
+              type="email"
+              required
+              placeholder="din@email.se"
+              class="w-full border border-slate-300 rounded-lg px-4 py-3 outline-none focus:border-yellow-400 focus:ring-2 focus:ring-yellow-100">
+
+          </div>
+
+
+          <div>
+
+            <label for="phone" class="block text-sm font-semibold mb-2">
+              Telefon
+            </label>
+
+            <input
+              id="phone"
+              name="phone"
+              type="tel"
+              placeholder="Ditt telefonnummer"
+              class="w-full border border-slate-300 rounded-lg px-4 py-3 outline-none focus:border-yellow-400 focus:ring-2 focus:ring-yellow-100">
+
+          </div>
+
+
+          <div>
+
+            <label for="message" class="block text-sm font-semibold mb-2">
+              Berätta om projektet
+            </label>
+
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              required
+              placeholder="Vad behöver du hjälp med?"
+              class="w-full border border-slate-300 rounded-lg px-4 py-3 outline-none resize-none focus:border-yellow-400 focus:ring-2 focus:ring-yellow-100"></textarea>
+
+          </div>
+
+
+          <button
+            type="submit"
+            class="w-full bg-slate-950 text-white font-bold py-4 rounded-lg hover:bg-slate-800 transition">
+
+            Skicka förfrågan
+
+          </button>
+
+
+          <p id="successMessage"
+             class="hidden text-center text-green-600 font-semibold">
+            Tack! Din förfrågan är registrerad.
+          </p>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="bg-slate-950 text-white">
+
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 py-12">
+
+    <div class="grid md:grid-cols-2 gap-8 items-center">
+
+      <div>
+
+        <div class="flex items-center gap-3">
+
+          <div class="w-10 h-10 rounded-lg bg-yellow-400 flex items-center justify-center">
+
+            <svg class="w-6 h-6 text-slate-950" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+            </svg>
+
+          </div>
+
+          <div class="font-extrabold text-lg">
+            Min Elektriker i Norrköping
+          </div>
+
+        </div>
+
+        <p class="text-slate-400 mt-4 max-w-md">
+          Elinstallationer, service och elektriska lösningar
+          för projekt i Norrköping med omnejd.
+        </p>
+
+      </div>
+
+
+      <div class="md:text-right">
+
+        <a href="tel:+46735119927"
+           class="text-xl font-bold hover:text-yellow-400 transition">
+
+          073-511 99 27
+
+        </a>
+
+        <p class="text-slate-400 mt-2">
+          Norrköping / Östra Ryd
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <div class="border-t border-white/10 mt-10 pt-6 flex flex-col sm:flex-row justify-between gap-4 text-sm text-slate-500">
+
+      <p>
+        © 2026 Min Elektriker i Norrköping
+      </p>
+
+      <div class="flex gap-5">
+
+        <a href="#home" class="hover:text-white">
+          Hem
+        </a>
+
+        <a href="#services" class="hover:text-white">
+          Tjänster
+        </a>
+
+        <a href="#contact" class="hover:text-white">
+          Kontakt
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</footer>
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script>
+
+  // Mobile menu
+
+  const menuButton = document.getElementById("menuButton");
+  const mobileMenu = document.getElementById("mobileMenu");
+
+  menuButton.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+
+
+  // Close mobile menu when clicking a link
+
+  document.querySelectorAll("#mobileMenu a").forEach(link => {
+
+    link.addEventListener("click", () => {
+      mobileMenu.classList.add("hidden");
+    });
+
+  });
+
+
+  // Smooth scrolling
+
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+
+    link.addEventListener("click", function(e) {
+
+      const target = document.querySelector(this.getAttribute("href"));
+
+      if (target) {
+
+        e.preventDefault();
+
+        target.scrollIntoView({
+          behavior: "smooth",
+          block: "start"
+        });
+
+      }
+
+    });
+
+  });
+
+
+  // Fade-in animations
+
+  const fadeElements = document.querySelectorAll(".fade");
+
+  const observer = new IntersectionObserver((entries) => {
+
+    entries.forEach(entry => {
+
+      if (entry.isIntersecting) {
+
+        entry.target.classList.add("visible");
+
+        observer.unobserve(entry.target);
+
+      }
+
+    });
+
+  }, {
+    threshold: 0.12
+  });
+
+
+  fadeElements.forEach(element => {
+    observer.observe(element);
+  });
+
+
+  // Demo form
+
+  const contactForm = document.getElementById("contactForm");
+  const successMessage = document.getElementById("successMessage");
+
+  contactForm.addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    if (!contactForm.checkValidity()) {
+
+      contactForm.reportValidity();
+
+      return;
+
+    }
+
+    successMessage.classList.remove("hidden");
+
+    contactForm.reset();
+
+  });
+
+</script>
+
+</body>
+</html>
